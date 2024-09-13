@@ -59,4 +59,4 @@ By using a devcontainer, this project ensures that all team members are working 
 
 
 ### Disclaimer 
-This way created with the help of prompt engineering. Needs to be reformulated for report usage. 
+This was created with the help of prompt engineering. Needs to be reformulated for report usage. 
