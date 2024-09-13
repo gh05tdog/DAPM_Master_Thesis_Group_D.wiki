@@ -4,4 +4,4 @@
 * Start working on the branch
 * When committing remember to add "#7" for issue 7 such that the commits are linked to the issue
 * When done - create a [pull request](https://github.com/gh05tdog/DAPM_Master_Thesis_Group_D/wiki/Pull-requests)
-* Issue is moved to done
+* Issue is moved to done when pull request is closed
