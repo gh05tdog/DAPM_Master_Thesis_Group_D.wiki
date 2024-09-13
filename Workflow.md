@@ -1,4 +1,4 @@
-* Create [issue](https://github.com/gh05tdog/DAPM_Master_Thesis_Group_D/wiki/Issues)(or pick issue)
+* Create [issue] (https://github.com/gh05tdog/DAPM_Master_Thesis_Group_D/wiki/Issues)(or pick issue)
 * Make a branch from that issue
 * Update issue status
 * Start working on the branch
