@@ -56,3 +56,7 @@ In this project, the devcontainer uses the following setup:
 ### Conclusion
 
 By using a devcontainer, this project ensures that all team members are working in an identical, isolated environment. This setup minimizes environment-related issues, speeds up onboarding, and enhances productivity, allowing the team to focus on development rather than environment configuration.
+
+
+### Disclaimer 
+This way created with the help of prompt engineering. Needs to be reformulated for report usage. 
