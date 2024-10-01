@@ -4,6 +4,6 @@ There is one test project:
 Running the tests:
 1. Run the backend with `docker-compose up --build`
 2. Run the tests by either: 
-  * From CLI `dotnet test` inside the test project
-  * IDE 
-  * `docker-compose run dapm.clientapiendtoendtest`
+  - From CLI `dotnet test` inside the test project
+  - IDE 
+  - `docker-compose run dapm.clientapiendtoendtest`
