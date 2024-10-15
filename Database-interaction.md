@@ -17,4 +17,4 @@ psql -h localhost -p 5433 -U postgres -d DAPM_ResourceRegistry
 ### Step 3: Make youre queries`(example)
 ```bash
 SELECT * FROM "Pipelines";
-``
+```
