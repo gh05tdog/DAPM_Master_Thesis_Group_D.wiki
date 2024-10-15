@@ -1,1 +1,11 @@
-test test 
+
+##Folder structure
+The entire project is located within /Src. The project is destructured into its subcomponets, assets view ect. 
+### Assets: Static components such as icons, images, videos ect.
+### Components: smaller components which can be used to build larger components or pages. Examples are Grid layouts, buttons, cards or overviews.
+### configs: files for configuring the project. 
+### hooks: 
+### services:
+### state management: powered by : Redux -A JS library for predictable and maintainable global state management see [Redux webpage](https://redux.js.org/)
+### utils: utility functions /
+### views: webpage views containing the framework needed to build the page from components, assests ect.
