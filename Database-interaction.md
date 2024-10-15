@@ -4,7 +4,7 @@ This guide explains how to connect to the Postgres database running in a Docker 
 
 ### Step 1: Open a Terminal
 
-Make sure you have `psql` installed on your local machine. If it's not installed, follow instructions for your OS to install it.
+Make sure you have `psql` installed in your development environment. If it's not installed, follow instructions for your OS to install it.
 
 ### Step 2: Connect to the Database
 
