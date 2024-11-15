@@ -11,3 +11,4 @@
 
 # Other services
 * Jenkins can be accessed on http://se2-d.compute.dtu.dk:8080.
+* Keycloak can be accessed on https://se2-d.compute.dtu.dk:8888.
